@@ -1,0 +1,10 @@
+# iso
+assets/iso/
+
+# config
+/config
+
+# talos config files
+controlplane.yaml
+worker.yaml
+talosconfig
