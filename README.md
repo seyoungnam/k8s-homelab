@@ -10,17 +10,6 @@ Welcome to my Kubernetes Homelab repository. This project documents the journey 
 
 **Goal:** To create a highly available cluster using GitOps principles to host personal services.
 
-## 🏗 Architecture
-
-<!-- Optional: Insert a diagram here. MermaidJS is great for this. -->
-<!-- Example:
-```mermaid
-graph TD;
-    Internet-->Router;
-    Router-->LoadBalancer;
-    LoadBalancer-->MasterNodes;
-    LoadBalancer-->WorkerNodes;
-
 
 ## 🛠 Tech Stack
 
